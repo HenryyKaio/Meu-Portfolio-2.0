@@ -47,7 +47,8 @@
     height: 100%;
     background-image: url("https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiXvHgKHeycTnnGYvCY3Viw29v4bGy7B-D2cEJKFSXIOZXfsY00hnGOSKdPWwP6gl43RKp-09BziGI1bQgrkn58lm4KNb64CT7uhcjeH7mZmM1E9y2UwqzUTNYpJWE3jI016PUx9N504zYk/s1600/Stardew-Valley.jpg");
     background-size: cover;
-    filter: blur(3px);
+    background-position: center;
+    filter: blur(5px);
     z-index: -1;
     transform: scale(1.5);
 }
