@@ -1,0 +1,53 @@
+.py-5 .container .timeline {
+    border-left: 5px solid black;
+}
+
+.py-5 .container .timeline .circulo {
+    width: 25px;
+    height: 25px;
+    border: 1px solid black;
+    position: absolute;
+
+    border-radius: 50%;
+}
+
+.musica {
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.musica::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("https://images.pexels.com/photos/32921115/pexels-photo-32921115.jpeg?cs=srgb&dl=pexels-caique-araujo-101156227-32921115.jpg&fm=jpg");
+    background-size: cover;
+    filter: blur(3px);
+    z-index: -1;
+    transform: scale(1.5);
+    
+}
+
+.jogos{
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.jogos::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiXvHgKHeycTnnGYvCY3Viw29v4bGy7B-D2cEJKFSXIOZXfsY00hnGOSKdPWwP6gl43RKp-09BziGI1bQgrkn58lm4KNb64CT7uhcjeH7mZmM1E9y2UwqzUTNYpJWE3jI016PUx9N504zYk/s1600/Stardew-Valley.jpg");
+    background-size: cover;
+    filter: blur(3px);
+    z-index: -1;
+    transform: scale(1.5);
+}
