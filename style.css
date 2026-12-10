@@ -11,6 +11,10 @@
     border-radius: 50%;
 }
 
+
+
+
+/* Pesquisei como fazer pra aplicar um fundo de imagem com blur numa section sem afetar o conteúdo dela e descobri que a melhor forma é criar um pseudo-elemento com ::before, isto é, cria uma elemento filho logo no início de um documento html, nesse caso cria-se um pseudo-elemento no canto superior direito que ocupa todo o espaço da div pai, tem o background e o filtro que eu quero mas está atrás dos elementos da seção usando o z-index */
 .musica {
     position: relative;
     overflow: hidden;
@@ -28,17 +32,18 @@
     background-size: cover;
     filter: blur(3px);
     z-index: -1;
+    /* o transform ajuda a tirar as bordas brancas que o filter blur causa */
     transform: scale(1.5);
-    
+
 }
 
-.jogos{
+.jogos {
     position: relative;
     overflow: hidden;
     z-index: 1;
 }
 
-.jogos::before{
+.jogos::before {
     content: "";
     position: absolute;
     top: 0;
@@ -46,6 +51,27 @@
     width: 100%;
     height: 100%;
     background-image: url("https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiXvHgKHeycTnnGYvCY3Viw29v4bGy7B-D2cEJKFSXIOZXfsY00hnGOSKdPWwP6gl43RKp-09BziGI1bQgrkn58lm4KNb64CT7uhcjeH7mZmM1E9y2UwqzUTNYpJWE3jI016PUx9N504zYk/s1600/Stardew-Valley.jpg");
+    background-size: cover;
+    background-position: center;
+    filter: blur(5px);
+    z-index: -1;
+    transform: scale(1.5);
+}
+
+.robotica {
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.robotica::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("https://images.cults3d.com/MBIX-qphkM_y5zpGW3o9MZQbpvM=/516x516/filters:no_upscale()/https://fbi.cults3d.com/uploaders/37881732/illustration-file/085fe41d-6b63-4a24-bd6a-c720ed515b35/IMG_20240420_161741.jpg");
     background-size: cover;
     background-position: center;
     filter: blur(5px);
