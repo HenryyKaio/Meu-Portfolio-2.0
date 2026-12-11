@@ -7,6 +7,7 @@
     <title>Henry Kaio</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
     <link rel="shortcut icon" href="portfolio.png" type="image/x-icon">
     <link rel="stylesheet" href="style.css">
 
@@ -32,8 +33,9 @@
                     <li class="nav-item"><a href="#" class="nav-link">Início</a></li>
                     <li class="nav-item"><a href="#projetos" class="nav-link">Meus projetos</a></li>
                     <li class="nav-item"><a href="#sobreMim" class="nav-link">Sobre mim</a></li>
-                    <li class="nav-item"><a href="" class="nav-link">Contato</a></li>
-                    <li class="nav-item"><a href="" class="btn btn-primary">Ver projetos</a></li>
+                    <li class="nav-item"><a href="#interesses" class="nav-link">Meus interesses</a></li>
+                    <li class="nav-item"><a href="https://github.com/HenryyKaio?tab=repositories"
+                            class="btn btn-primary" target="_blank">Ver projetos</a></li>
                 </ul>
             </div>
         </div>
@@ -394,6 +396,8 @@
     <section class="py-5">
         <div class="container">
             <h1 class="text-center">Minha Trajetória</h1>
+            <p class="text-secondary lead text-center">Um pouco dos momentos mais marcantes e importantes da minha vida
+                até aqui</p>
             <div class="border-start border-2 border-primary ms-3 ps-4">
 
                 <!-- Item 1 -->
@@ -434,7 +438,9 @@
 
     <!-- Seção Além da programação -->
     <h1 class="text-center fw-bold">Além da programação</h1>
-    <section class=" mt-4">
+    <p class="text-secondary lead text-center">Uma área dedicada aos meus interesses pessoais onde eu falo um pouco
+        sobre cada um deles</p>
+    <section class=" mt-4" id="interesses">
         <!-- SubSeção música -->
         <section class="musica py-5">
             <div class="container text-light">
@@ -499,7 +505,7 @@
                 <p class="my-4">O meu único contato com jogos de console mesmo foram poucas vezes em que eu jogava no
                     playstation 2 do meu tio e jogava FIFA street, Gran turismo, God of war II e um joguinho muito massa
                     do scooby-doo chamado Scooby-doo Spooky Swamp.</p>
-                <div class="row mt-5">
+                <div class="row mt-5 align-items-start">
                     <div class="col-7">
                         <p class="mt-3">Como eu só tinha acesso ao meu computador para jogar, eu joguei muitos jogos
                             piratas e principalmente jogos que eram nativos de Computador, então eu cresci jogando muito
@@ -560,7 +566,8 @@
                 </div>
             </div>
         </section>
-        <section class="robotica border-top border-3 border-dark">
+        <!-- SubSeção Robótica -->
+        <section class="robotica pb-5 border-top border-3 border-dark">
             <div class="container text-light">
                 <h2 class="mt-5 fw-bold">Robótica</h2>
                 <p class="mt-5 text-start">Sem dúvidas uma das melhores partes do meu ano foi a participação na
@@ -573,43 +580,155 @@
                     loucura participar de um projeto na robótica, mas essa é uma coisa que a gente só entende vivendo na
                     prática o desespero de ir evoluindo o seu robô seguidor de linha no dia da competição buscando
                     atingir um tempo melhor.</p>
-                <p>Tenho muito carinho pelos dias de robótica e com certeza quero participar mais anos aprendendo e
-                    evoluindo minhas habilidades e meus conhecimentos na robótica</p>
-                <div class="row">
-                    <div class="col-6">
-                        <div id="carouselExampleIndicators" class="carousel slide">
-                            <div class="carousel-indicators">
-                                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0"
-                                    class="active" aria-current="true" aria-label="Slide 1"></button>
-                                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
-                                    aria-label="Slide 2"></button>
-                                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
-                                    aria-label="Slide 3"></button>
-                            </div>
-                            <div class="carousel-inner">
-                                <div class="carousel-item active">
-                                    <img src="Eu.jpg" class="d-block w-100" alt="...">
-                                </div>
-                                <div class="carousel-item">
-                                    <img src="..." class="d-block w-100" alt="...">
-                                </div>
-                                <div class="carousel-item">
-                                    <img src="..." class="d-block w-100" alt="...">
-                                </div>
-                            </div>
-                            <button class="carousel-control-prev" type="button"
-                                data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
-                                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                                <span class="visually-hidden">Previous</span>
-                            </button>
-                            <button class="carousel-control-next" type="button"
-                                data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
-                                <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                                <span class="visually-hidden">Next</span>
-                            </button>
+                <div class="row mt-5">
+                    <div class="col-lg-4">
+                        <div class="card object-fit-cover mb-5 overflow-hidden" style="width:25rem; height:600px;">
+                            <video src="Shell-fi.mp4" loop autoplay muted>
+
+                            </video>
+                        </div>
+                        <div class="card-body text-center text-md-start text-lg-center mb-5 mb-lg-0">
+                            <p class="card-text">Shell-fi dando os seus primeiros passos.</p>
                         </div>
                     </div>
-                    <div class="col-4"></div>
+                    <div class="col-lg-8">
+                        <p>Tenho muito carinho pelos dias de robótica e com certeza quero participar mais anos
+                            aprendendo e
+                            evoluindo minhas habilidades e meus conhecimentos na robótica. Posso afirmar com muita
+                            certeza que a viagem para a competição de robótica em Matinhos foi uma das melhores da minha
+                            vida e uma memória que sempre vou lembrar com muita alegria e carinho, pois foi um momento
+                            de muito aprendizado e um momento muito divertido com os meus amigos.</p>
+                        <div class="row mt-5">
+                            <div class="col-10 mx-auto">
+                                <div id="carouselExampleIndicators" class="carousel slide">
+                                    <div class="carousel-indicators">
+                                        <button type="button" data-bs-target="#carouselExampleIndicators"
+                                            data-bs-slide-to="0" class="active" aria-current="true"
+                                            aria-label="Slide 1"></button>
+                                        <button type="button" data-bs-target="#carouselExampleIndicators"
+                                            data-bs-slide-to="1" aria-label="Slide 2"></button>
+                                        <button type="button" data-bs-target="#carouselExampleIndicators"
+                                            data-bs-slide-to="2" aria-label="Slide 3"></button>
+                                        <button type="button" data-bs-target="#carouselExampleIndicators"
+                                            data-bs-slide-to="3" aria-label="Slide 4"></button>
+                                        <button type="button" data-bs-target="#carouselExampleIndicators"
+                                            data-bs-slide-to="4" aria-label="Slide 5"></button>
+                                        <button type="button" data-bs-target="#carouselExampleIndicators"
+                                            data-bs-slide-to="5" aria-label="Slide 6"></button>
+                                    </div>
+                                    <div class="carousel-inner">
+                                        <div class="carousel-item active">
+                                            <img src="Eu.jpg" class="d-block w-100 object-fit-cover" height="500"
+                                                alt="...">
+                                        </div>
+                                        <div class="carousel-item">
+                                            <img src="Shell-fi.jpg" class="d-block w-100 object-fit-cover" height="500"
+                                                alt="...">
+                                        </div>
+                                        <div class="carousel-item">
+                                            <img src="Time_Shell-fi.jpg" class="d-block w-100 object-fit-cover"
+                                                height="500" alt="...">
+                                        </div>
+                                        <div class="carousel-item">
+                                            <img src="Eu_Benjamim.jpg" class="d-block w-100 object-fit-cover"
+                                                height="500" alt="...">
+                                        </div>
+                                        <div class="carousel-item">
+                                            <img src="Time-Shell-fi2.jpg" class="d-block w-100 object-fit-cover"
+                                                height="500" alt="...">
+                                        </div>
+                                        <div class="carousel-item">
+                                            <img src="Amigos.jpg" class="d-block w-100 object-fit-cover" height="500"
+                                                alt="...">
+                                        </div>
+                                    </div>
+                                    <button class="carousel-control-prev" type="button"
+                                        data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+                                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                        <span class="visually-hidden">Previous</span>
+                                    </button>
+                                    <button class="carousel-control-next" type="button"
+                                        data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+                                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                        <span class="visually-hidden">Next</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Subseção Origami -->
+        <section class="origami py-5">
+            <div class="container text-light">
+                <h2>Origami</h2>
+                <p class="mt-4">Talvez um dos meus hobbies mais interessantes e mais desconhecidos num geral, é a arte
+                    de fazer origamis, origamis esses que vão muito além do que fazer animais por meio de dobraduras de
+                    papel</p>
+                <p class="mt-5">Meu gosto por origamis começou na pandemia, em 2021, quando eu estava tendo aula à
+                    distância e a professora de artes passou a atividade de fazer um origami de coelho em referência à
+                    pascoa que estava perto. Eu fiz e além de achar muito divertido e interessante saber fazer um,
+                    pensei que era um ótimo hobbie para a pandemia. Então a partir daí eu fui olhando diversos tutoriais
+                    de vários tipos de origami, desde animais como coelhos, tubarões, leões, sapos, até origmais de
+                    armas ninja e etc...</p>
+                <div class="row mt-5 align-items-start">
+                    <div class="col-8">
+                        <p class="mt-3">Faz um bom tempo que a minha vó tem um ganso feito de origami 3d como porta
+                            coisas pra
+                            sua cômoda e depois de um tempo sem fazer nada durante as férias de 2024 pra 2025, eu decidi
+                            que
+                            queria fazer outros tipos de origamis, queria fazer os origamis 3d.</p>
+                        <p class="mt-3">Fazer um origami 3d é algo que exige muita paciência e eu diria muita força de
+                            vontade, porque além de ser um processo demorado, muitas vezes confuso de se entender o que
+                            tem que fazer, além do fato de ser algo bem nichado e com poucos tutoriais, é uma arte que
+                            vai dar errado várias e várias vezes, e que você tem vontade de desistir na primeira falha.
+                        </p>
+                        <p class="mt-2">O primeiro passo pra se fazer o origami 3d é recortar uma folha A4 em 32 partes,
+                            caso você não tenha um bloco com folhas A9. Cada um desses pequenos retângulos se tornará
+                            uma pecinha pro origami 3d. Alguns origamis 3d podem usar até milhares de peças, então você
+                            vai precisar recortar várias folhas A4. Depois, cada retângulo precisa ser dobrado no
+                            formato das pecinhas seguindo uma sequência de dobras específico, um algoritmo. Esse
+                            processo pode levar várias horas direto ou até dias</p>
+                        <p>Após isso então, é feita a montagem da figura. Eu me diverti um pouco nas férias fazendo
+                            diversos tipos de figuras 3d. Sem sombra de dúvidas o maior desafio pra mim foi fazer uma
+                            flor de origami 3d. ela usava centenas de peças e tinha uma montagem muito difícil que deu
+                            errado várias vezes. Eu tive que remontar ela pelo menos 15 vezes e usar um pouquinho de
+                            cola pra dar certo, mas foi muito satisfatório ver ela pronta.</p>
+
+                        <div class="row mt-5 align-items-start">
+                            <div class="col-lg-6">
+                                <div class="card" style="width: 18rem;">
+                                    <img src="Origami.jpeg" class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <p class="card-text text-secondary text-center">Meu primeiro origami 3d</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-6 d-flex justify-content-lg-end mt-4 mt-lg-0">
+                                <div class="card" style="width: 18rem;">
+                                    <img src="Rosa_origami.jpeg" class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <p class="card-text text-secondary text-center">O origami de rosa 3d que eu
+                                            mecionei acima.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="col-4 d-flex justify-content-end">
+                        <div class="card" style="width: 18rem; height: 65%">
+                            <img src="https://i.pinimg.com/736x/f6/3c/75/f63c75344a7b8618a413cd142bb7e836.jpg"
+                                class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <p class="card-text">O origami 3D consiste em dobrar centenas de pecinhas e depois
+                                    montá-las em uma figura maior.</p>
+                            </div>
+                        </div>
+
+                    </div>
                 </div>
             </div>
         </section>
@@ -620,9 +739,17 @@
     <footer class="bg-dark text-white py-5">
 
         <div class="container">
-            <marquee behavior="scroll" direction="left">
-                Feito com todo o carinho durante as aulas de desenvolvimento web do IFPR <span></span>
-            </marquee>
+            <div class="row">
+                <div class="col-6">
+                    <h5>Contato</h5>
+                    <span class="d-flex gap-1"><i class="bi bi-linkedin"></i><a href="https://www.linkedin.com/in/henry-kaio-jackowski-928b99443/"
+                            class="nav-link">Linkedin</a></span>
+                    <span class="d-flex gap-1"><i class="bi bi-instagram"></i><a href="https://www.instagram.com/hkaiojack/" class="nav-link">hkaiojack</a></span>
+                    <span class="d-flex gap-1"><i class="bi bi-envelope"></i><a href="mailto:henr.educ13&#64;gmail.com"
+                            class="nav-link">henr.educ13&#64;gmail.com</a></span>
+                </div>
+                <div class="col-6"></div>
+            </div>
         </div>
 
 

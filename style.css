@@ -1,3 +1,5 @@
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css");
+
 .py-5 .container .timeline {
     border-left: 5px solid black;
 }
@@ -28,8 +30,9 @@
     left: 0;
     width: 100%;
     height: 100%;
-    background-image: url("https://images.pexels.com/photos/32921115/pexels-photo-32921115.jpeg?cs=srgb&dl=pexels-caique-araujo-101156227-32921115.jpg&fm=jpg");
+    background-image: url("https://images.wallpaperscraft.com/image/single/piano_keys_musical_instrument_196425_938x1668.jpg");
     background-size: cover;
+    background-position: center;
     filter: blur(3px);
     z-index: -1;
     /* o transform ajuda a tirar as bordas brancas que o filter blur causa */
@@ -74,6 +77,27 @@
     background-image: url("https://images.cults3d.com/MBIX-qphkM_y5zpGW3o9MZQbpvM=/516x516/filters:no_upscale()/https://fbi.cults3d.com/uploaders/37881732/illustration-file/085fe41d-6b63-4a24-bd6a-c720ed515b35/IMG_20240420_161741.jpg");
     background-size: cover;
     background-position: center;
+    filter: blur(5px);
+    z-index: -1;
+    transform: scale(1.5);
+}
+
+.origami {
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.origami::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("https://lblartes.com.br/wp-content/uploads/2020/08/Origami-de-drag%C3%A3o-vermelho.jpg");
+    background-size: cover;
+    background-position: top;
     filter: blur(5px);
     z-index: -1;
     transform: scale(1.5);
