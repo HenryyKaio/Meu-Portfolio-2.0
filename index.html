@@ -22,7 +22,7 @@
 <body>
 
 
-    <nav class="navbar bg-light navbar-light navbar-expand-lg sticky-top">
+    <nav class="navbar bg-body-tertiary navbar-light navbar-expand-lg sticky-top">
 
         <div class="container">
             <a href="" class="navbar-brand fw-bold"><span class="text-info">Henry </span>Kaio 2.0</a>
@@ -36,6 +36,10 @@
                     <li class="nav-item"><a href="#interesses" class="nav-link">Meus interesses</a></li>
                     <li class="nav-item"><a href="https://github.com/HenryyKaio?tab=repositories"
                             class="btn btn-primary" target="_blank">Ver projetos</a></li>
+                    <li class="nav-item"> <button id="btnTema" type="button" class="btn btn-outline-secondary">
+                            <i class="bi bi-moon-stars"></i>
+                            
+                        </button></li>
                 </ul>
             </div>
         </div>
@@ -126,7 +130,7 @@
                                 <a href="https://henryykaio.github.io/Trabalho-Portfolio/index.html" target="_blank"
                                     class="btn btn-primary flex-fill">Ver site</a>
                                 <a href="https://github.com/HenryyKaio/Trabalho-Portfolio" target="_blank"
-                                    class="btn btn-outline-dark">Github</a>
+                                    class="btn btn-outline-secondary">Github</a>
                             </div>
 
                         </div>
@@ -154,7 +158,7 @@
                                 <a href="https://henryykaio.github.io/Clone-Site-Itaipu/" target="_blank"
                                     class="btn btn-primary flex-fill">Ver site</a>
                                 <a href="https://github.com/HenryyKaio/Clone-Site-Itaipu" target="_blank"
-                                    class="btn btn-outline-dark">Github</a>
+                                    class="btn btn-outline-secondary">Github</a>
                             </div>
 
                         </div>
@@ -182,7 +186,7 @@
                                 <a href="https://henryykaio.github.io/Atividade-Pokedex-API/" target="_blank"
                                     class="btn btn-primary flex-fill">Ver site</a>
                                 <a href="https://github.com/HenryyKaio/Atividade-Pokedex-API" target="_blank"
-                                    class="btn btn-outline-dark">Github</a>
+                                    class="btn btn-outline-secondary">Github</a>
                             </div>
 
                         </div>
@@ -209,7 +213,7 @@
                                 <a href="https://henryykaio.github.io/Trabalho-Site-Politico/index.html" target="_blank"
                                     class="btn btn-primary flex-fill">Ver site</a>
                                 <a href="https://github.com/HenryyKaio/Trabalho-Site-Politico" target="_blank"
-                                    class="btn btn-outline-dark">Github</a>
+                                    class="btn btn-outline-secondary">Github</a>
                             </div>
 
                         </div>
@@ -235,7 +239,7 @@
                                 <a href="https://henryykaio.github.io/Trabalho-Formulario/" target="_blank"
                                     class="btn btn-primary flex-fill">Ver site</a>
                                 <a href="https://github.com/HenryyKaio/Trabalho-Formulario" target="_blank"
-                                    class="btn btn-outline-dark">Github</a>
+                                    class="btn btn-outline-secondary">Github</a>
                             </div>
 
                         </div>
@@ -253,6 +257,8 @@
 
                             <span class="badge rounded-pill bg-dark mb-3">Backend</span>
                             <span class="badge rounded-pill text-bg-primary mb-3">PHP</span>
+                            <span class="badge rounded-pill text-bg-warning mb-3">MySql</span>
+
 
                             <h4 class="card-title fw-bold">Restaurante Ostinato</h4>
                             <p class="card-text text-secondary mt-2">Uma aplicação em php que registra pedidos de um
@@ -260,7 +266,7 @@
 
                             <div class="d-flex gap-3">
                                 <a href="https://github.com/HenryyKaio/Trabalho-Restaurante-Ostinato" target="_blank"
-                                    class="btn btn-outline-dark flex-fill">Github</a>
+                                    class="btn btn-outline-secondary flex-fill">Github</a>
                             </div>
 
                         </div>
@@ -404,31 +410,55 @@
                 <div class="position-relative mb-4">
                     <span class="position-absolute top-0 start-0 translate-middle p-2 bg-primary rounded-circle"
                         style="margin-left: -24px; margin-top: 8px;"></span>
-                    <h6 class="fw-bold mb-0">Primeiro ponto</h6>
-                    <small class="text-muted">Descrição curta aqui.</small>
+                    <h6 class="fw-bold mb-0">Minha entrada no IFPR</h6>
+                    <button type="button" class="nav-link text-secondary" data-bs-toggle="popover" data-bs-html="true"
+                        data-bs-title="08/03/2025"
+                        data-bs-content='<img src="Timeline/Eu_Estevão.jpeg".jpg" alt="Foto IFPR" class="img-fluid rounded"> <p class="text-secondary">Uma das fases mais importantes na minha vida foi entrar no IFPR, não só pelo crescimento acadêmico e pelas oportunidades que tive aqui, mas também pelas amizades incríveis que fiz.</p>'>Clique
+                        pra saber mais</button>
                 </div>
 
                 <!-- Item 2 -->
                 <div class="position-relative mb-4">
                     <span class="position-absolute top-0 start-0 translate-middle p-2 bg-primary rounded-circle"
                         style="margin-left: -24px; margin-top: 8px;"></span>
-                    <h6 class="fw-bold mb-0">Segundo ponto</h6>
-                    <small class="text-muted">Descrição curta aqui.</small>
-                </div>
-
-                <div class="position-relative mb-4">
-                    <span class="position-absolute top-0 start-0 translate-middle p-2 bg-primary"
-                        style="margin-left: -24px; margin-top: 8px;"></span>
-                    <h6 class="fw-bold mb-0">Segundo ponto</h6>
-                    <small class="text-muted">Descrição curta aqui.</small>
+                    <h6 class="fw-bold mb-0">Meu primeiro projeto de jogo</h6>
+                    <button type="button" class="nav-link text-secondary" data-bs-toggle="popover" data-bs-html="true"
+                        data-bs-title="20/05/2025"
+                        data-bs-content='<img src="Timeline/Hackline.png" alt="Foto IFPR" class="img-fluid rounded"> <p class="text-secondary">O meu primeiro projeto na área de programção, a criação de um jogo de plataforma usando scratch em que eu fiz as mecânicas e trilhas sonorsa do jogo </p>'>Clique
+                        pra saber mais</button>
                 </div>
 
                 <!-- Item 3 -->
-                <div class="position-relative">
-                    <span class="position-absolute top-0 start-0 translate-middle p-2 bg-secondary rounded-circle"
+                <div class="position-relative mb-4">
+                    <span class="position-absolute top-0 start-0 translate-middle p-2 bg-primary rounded-circle"
                         style="margin-left: -24px; margin-top: 8px;"></span>
-                    <h6 class="fw-bold mb-0">Terceiro ponto</h6>
-                    <small class="text-muted">Descrição curta aqui.</small>
+                    <h6 class="fw-bold mb-0">Minha primeira Latinoware</h6>
+                    <button type="button" class="nav-link text-secondary" data-bs-toggle="popover" data-bs-html="true"
+                        data-bs-title="23/10/2025"
+                        data-bs-content='<img src="Timeline/Eu_latinoware.jpeg" alt="Eu ao lado do Madog" class="img-fluid rounded"> <p class="text-secondary">O melhor passeio do ano, o meu primeiro evento de tecnologia em que eu pude vivenciar experiências novas, conhecer pessoas que eu sempre quis e desenvolver networking, sem dúvidas um marco inesquecível na minha vida.</p>'>Clique
+                        pra saber mais</button>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="position-relative mb-4">
+                    <span class="position-absolute top-0 start-0 translate-middle p-2 bg-primary rounded-circle"
+                        style="margin-left: -24px; margin-top: 8px;"></span>
+                    <h6 class="fw-bold mb-0">Entrada na robótica</h6>
+                    <button type="button" class="nav-link text-secondary" data-bs-toggle="popover" data-bs-html="true"
+                        data-bs-title="30/03/2026"
+                        data-bs-content='<img src="Timeline/Robotica.jpeg" alt="Eu na robótica" class="img-fluid rounded"> <p class="text-secondary">A melhor coisa que eu fiz esse ano foi entrar pro projeto da robótica. Aqui eu fiz novos amigos e pude vivenciar experiências inesquecíveis e completamente novas, que eu nunca esperava viver antes.</p>'>Clique
+                        pra saber mais</button>
+                </div>
+
+                <!-- Item 5 -->
+                <div class="position-relative">
+                    <span class="position-absolute top-0 start-0 translate-middle p-2 bg-info rounded-circle"
+                        style="margin-left: -24px; margin-top: 8px;"></span>
+                    <h6 class="fw-bold mb-0">Viagem para Matinhos</h6>
+                    <button type="button" class="nav-link text-secondary" data-bs-toggle="popover" data-bs-html="true"
+                        data-bs-title="07/10/2026"
+                        data-bs-content='<img src="Timeline/Equipe_robofalls.jpeg" alt="Eu na robótica" class="img-fluid rounded"> <p class="text-secondary">Com certeza uma das melhores viagens que eu já fiz na minha vida. Quando digo que nunca tinha imaginado viver isso antes, é verdade pura, nessa viagem eu consegui aprender muito e me divertir muito mais, carregando apenas memórias boas e inesquecíveis dela.</p>'>Clique
+                        pra saber mais</button>
                 </div>
 
             </div>
@@ -583,7 +613,7 @@
                 <div class="row mt-5">
                     <div class="col-lg-4">
                         <div class="card object-fit-cover mb-5 overflow-hidden" style="width:25rem; height:600px;">
-                            <video src="Shell-fi.mp4" loop autoplay muted>
+                            <video src="Robótica/Shell-fi.mp4" loop autoplay muted>
 
                             </video>
                         </div>
@@ -618,28 +648,28 @@
                                     </div>
                                     <div class="carousel-inner">
                                         <div class="carousel-item active">
-                                            <img src="Eu.jpg" class="d-block w-100 object-fit-cover" height="500"
-                                                alt="...">
+                                            <img src="Robótica/Eu.jpg" class="d-block w-100 object-fit-cover"
+                                                height="500" alt="Eu na competição da robótica">
                                         </div>
                                         <div class="carousel-item">
-                                            <img src="Shell-fi.jpg" class="d-block w-100 object-fit-cover" height="500"
-                                                alt="...">
+                                            <img src="Robótica/Shell-fi.jpg" class="d-block w-100 object-fit-cover"
+                                                height="500" alt="Nosso robô Shell-fi">
                                         </div>
                                         <div class="carousel-item">
-                                            <img src="Time_Shell-fi.jpg" class="d-block w-100 object-fit-cover"
-                                                height="500" alt="...">
+                                            <img src="Robótica/Time_Shell-fi.jpg" class="d-block w-100 object-fit-cover"
+                                                height="500" alt="Time Shell-fi">
                                         </div>
                                         <div class="carousel-item">
-                                            <img src="Eu_Benjamim.jpg" class="d-block w-100 object-fit-cover"
-                                                height="500" alt="...">
+                                            <img src="Robótica/Eu_Benjamim.jpg" class="d-block w-100 object-fit-cover"
+                                                height="500" alt="Eu e benjamim em matinhos">
                                         </div>
                                         <div class="carousel-item">
-                                            <img src="Time-Shell-fi2.jpg" class="d-block w-100 object-fit-cover"
-                                                height="500" alt="...">
+                                            <img src="Robótica/Time-Shell-fi2.jpg"
+                                                class="d-block w-100 object-fit-cover" height="500" alt="Time Shell-fi">
                                         </div>
                                         <div class="carousel-item">
-                                            <img src="Amigos.jpg" class="d-block w-100 object-fit-cover" height="500"
-                                                alt="...">
+                                            <img src="Robótica/Amigos.jpg" class="d-block w-100 object-fit-cover"
+                                                height="500" alt="Eu e meus amigos na competição">
                                         </div>
                                     </div>
                                     <button class="carousel-control-prev" type="button"
@@ -738,9 +768,10 @@
     <!-- RODAPÉ -->
     <footer class="bg-dark text-white py-5">
 
+        <!-- Não faço ideia do que colocar nesse rodapé -->
         <div class="container">
             <div class="row">
-                <div class="col-lg-2 col-md-4 mt-5">
+                <div class="col-lg-2 col-md-4">
                     <h5>Contato</h5>
                     <span class="d-flex gap-1"><i class="bi bi-linkedin"></i><a
                             href="https://www.linkedin.com/in/henry-kaio-jackowski-928b99443/"
@@ -750,28 +781,27 @@
                     <span class="d-flex gap-1"><i class="bi bi-envelope"></i><a href="mailto:henr.educ13&#64;gmail.com"
                             class="nav-link">henr.educ13&#64;gmail.com</a></span>
                 </div>
-                <div class="col-lg-10 col-md-8">
+                <div class="col-lg-10 col-md-8 d-flex align-items-center justify-content-end">
                     <p class="text-center mt-3">Este site foi feito com intuito pedagógico para encerrar a matéria de
                         Desenvolvimento Web, mas também funciona como o portfólio pessoal.</p>
                 </div>
             </div>
-             <div class="row mt-4 mt-lg-0">
-                        <div class="col-lg-11 gap-3 col-md-10 d-flex justify-content-end">
-                            <p class="mt-4 text-center">site desenvolvido no Instituto Federal do Paraná Campus Foz do
-                                Iguaçu</p>
-                            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Instituto_Federal_do_Paran%C3%A1_-_Marca_Vertical_2015.svg/960px-Instituto_Federal_do_Paran%C3%A1_-_Marca_Vertical_2015.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
-                                alt="" class="img-fluid" width="100px">
-                        </div>
-                    </div>
+            <div class="row mt-4 mt-lg-0">
+                <div class="col-lg-11 gap-3 col-md-10 d-flex justify-content-end">
+                    <p class="mt-4 text-center">site desenvolvido no Instituto Federal do Paraná Campus Foz do
+                        Iguaçu</p>
+                    <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Instituto_Federal_do_Paran%C3%A1_-_Marca_Vertical_2015.svg/960px-Instituto_Federal_do_Paran%C3%A1_-_Marca_Vertical_2015.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
+                        alt="" class="img-fluid" width="100px">
+                </div>
+            </div>
         </div>
 
 
     </footer>
 
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
-        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js">
+    </script>
+    <script src="script.js"></script>
 </body>
 
 </html>
