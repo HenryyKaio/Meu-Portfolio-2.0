@@ -6,8 +6,6 @@ const popoverList = [...popoverTriggerList].map(popoverTriggerEl => new bootstra
 // Esse é o código para fazer o modo escuro e modo claro
 const html = document.documentElement;
 const btn = document.getElementById('btnTema');
-const nav = document.querySelector('nav');
-
 
 function atualizarBotao(tema) {
     if (tema === 'dark') {
